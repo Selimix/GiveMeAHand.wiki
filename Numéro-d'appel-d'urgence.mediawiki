@@ -177,7 +177,7 @@ Pays d’[[Europe]] n’ayant pas le 112 actuellement :
 * Bosnie-Herzégovine : 93 (pompiers), 94 (secours médicaux), 92 (police)
 * Vatican : 113 (police), 118 (secours médicaux), 115 (pompiers)
 
-== [[Océanie]] ==
+== Océanie ==
 * Australie : [[000]], 11 444 (police fédérale)
 * Nouvelle-Zélande : 111 (police, ambulance, pompiers)
 
