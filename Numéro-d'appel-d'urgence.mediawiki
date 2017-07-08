@@ -8,10 +8,7 @@ Les '''numéros d'appel d'urgence''' sont des numéros de téléphone permettant
 ** Enfance maltraitée : 3033 (mobile)
 ** SAMU : 041403131 (fixe)
 ** Police : 17 (fixe) ou 1548 (mobile)
-** Remarque : 
-*** {{refnec|Fixe, ne peut qu’être appelé que par une ligne fixe}}.
-*** Mobile, peut être appelé par tout service téléphonie.
- 
+
 * Afrique du Sud : [[999 (numéro d'appel d'urgence)|999]] (secours urgents), 10111 (police)
 * Côte d'Ivoire :
 ** Pompiers : 180
